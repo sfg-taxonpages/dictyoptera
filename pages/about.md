@@ -8,18 +8,23 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 ## Project development and maintenance
 
+### Current working group
+
 |name|role|
 |----|----|
 | Heidi Hopkins | Lead Curator, Founding curator of termite data, with principal contributions from Krishna et al., 2013  |
 | Christian Lucanas | Data Contributor |
 | Dominic Evangelista| Data Contributor |
-| George Beccaloni\* | Founding curator of cockroach data |
-| Daniel Otte\* | Founding curator of mantid data
-| Laren Spearman\* | Founding curator of mantid data |
-| Martin Stiewe\* | Editor of mantid data |
-| David C. Eades\* | Species File Developer |
 
-_\* Now inactive._
+### Alumni
+
+|name|role|
+|----|----|
+| George Beccaloni | Founding curator of cockroach data |
+| Daniel Otte | Founding curator of mantid data
+| Laren Spearman | Founding curator of mantid data |
+| Martin Stiewe | Editor of mantid data |
+| David C. Eades | Species File Developer |
 
 - **Cite** this website: Dictyoptera Working Group, Dictyoptera Species File. [retrieval date]. <https://dictyoptera.speciesfile.org>. See also [Terms of use](#terms-of-use).
 
