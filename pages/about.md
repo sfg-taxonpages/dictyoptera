@@ -12,7 +12,7 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 
 |name|role|
 |----|----|
-| Heidi Hopkins | Lead Curator, Founding curator of termite data, with principal contributions from Krishna et al., 2013  |
+| Heidi Hopkins | Founding curator of termite data, with principal contributions from Krishna et al., 2013  |
 | Christian Lucanas | Data Contributor |
 | Dominic Evangelista| Data Contributor |
 
@@ -21,9 +21,9 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 |name|role|
 |----|----|
 | George Beccaloni | Founding curator of cockroach data |
-| Daniel Otte | Founding curator of mantid data
-| Laren Spearman | Founding curator of mantid data |
-| Martin Stiewe | Editor of mantid data |
+| Daniel Otte | Founding curator of mantis data
+| Laren Spearman | Founding curator of mantis data |
+| Martin Stiewe | Editor of mantis data |
 | David C. Eades | Species File Developer |
 
 - **Cite** this website: Dictyoptera Working Group, Dictyoptera Species File. [retrieval date]. <https://dictyoptera.speciesfile.org>. See also [Terms of use](#terms-of-use).
@@ -50,7 +50,7 @@ The following are the major efforts to catalog the cockroaches, termites and man
 - Catalogue of the Specimens of Blattariae in the Collection of the British Museum (1868) by Francis Walker
 - Genera Insectorum: Blattidae Series (1906–1910) by Robert Walter Campbell Shelford
 - Orthopterorum Catalogus: Pars 3, 4, 6, 7, 11, 13, 14: Blattariae (1962–1971) by Karlis Princis
-- Cockroach Species File (Digital) by George Beccaloni (~2005-2015), Heidi Hopkins (2015-present)
+- Cockroach Species File (Digital) by George Beccaloni (~2005-2019), Heidi Hopkins (2015-present)
   
 ### Termites:
 - Monographie der Termiten (1855–1860) by Hermann Hagen
@@ -59,7 +59,7 @@ The following are the major efforts to catalog the cockroaches, termites and man
 - Treatise on the Isoptera of the World (2013) in 7 Volumes by Kumar Krishna, David A. Grimaldi, Valerie Krishna, and Michael S. Engel
 - Isoptera Species File (Digital) by Heidi Hopkins (2023-present)
 
-### Mantids:
+### Mantises:
 - Histoire naturelle des insectes: Orthoptères (1838-1839) by Hermann Burmeister & Jean-Guillaume Audinet-Serville
 - Revisio Insectorum Familiae Mantidarum (1889) by John Obadiah Westwood
 - A Synonymic Catalogue of Orthoptera (1904) by William Forsell Kirby
@@ -73,7 +73,7 @@ In 2007, Inward et al. published their well-known paper showing that termites we
 
 In 2023, the Cockroach Species File transferred to a new platform (TaxonWorks), and the Isoptera Species File originated on the same platform. At the time there was no mechanism for combining these databases, but in June 2026 the two were finally unified to reflect the work of Inward et al. (2007). In November 2026 the Mantodea Species File, representing the sister order to Blattodea and abandoned since prior to migration to the new platform, was rescued and merged with the cockroach and termite data to form the new Dictyoptera Species File.
 
-Dictyoptera Species Files aims to become a complete catalog of the living, extinct and fossil cockroaches, termites and mantids of the world, including the current phylogeny of the order, full taxonomic histories of individual names, asserted distributions and images of each species, comprehensive bibliographies of research, and keys. Significant contributions have been made to the Dictyoptera Species File by a number of cockroach researchers in an on-going effort to keep the species file current, and to fill in data that is missing. Anyone interested in contributing to the maintenance and improvement of the species file is encouraged to make contact here <TrackerReport label="Get involved" tag="a" button-class="cursor-pointer" />.
+Dictyoptera Species Files aims to become a complete catalog of the living, extinct and fossil cockroaches, termites and mantises of the world, including the current phylogeny of the order, full taxonomic histories of individual names, asserted distributions and images of each species, comprehensive bibliographies of research, and keys. Significant contributions have been made to the Dictyoptera Species File by a number of cockroach researchers in an on-going effort to keep the species file current, and to fill in data that is missing. Anyone interested in contributing to the maintenance and improvement of the species file is encouraged to make contact here <TrackerReport label="Get involved" tag="a" button-class="cursor-pointer" />.
 
 
 ## Support and funding
