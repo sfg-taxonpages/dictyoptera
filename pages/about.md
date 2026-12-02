@@ -25,6 +25,8 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 | Daniel Otte | Founding curator of mantis data
 | Laren Spearman | Founding curator of mantis data |
 | Martin Stiewe | Editor of mantis data |
+| Rich Flood | Facilitator |
+| Marilyn Beckman | Facilitator |
 | David C. Eades | Species File Developer |
 
 - **Cite** this website: Dictyoptera Working Group, Dictyoptera Species File. [retrieval date]. <https://dictyoptera.speciesfile.org>. See also [Terms of use](#terms-of-use).
