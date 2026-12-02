@@ -1,6 +1,10 @@
 ---
 layout: blank
 ---
+
+<script setup>
+import SectionData from './components/Section/SectionData.vue'
+</script>
 <GalleryCarousel :depiction-id="[1279055,1279127,1303047,1279183,1279425,1303048,1279184,1279185,1303049,1279054,1279186,1303053,1279187,1279070,1303057,1279423,1279189,1303058,1279071,1279418,1303059,1279416,1279072,1303060,1279192,1279193,1303062,1279419,1279194,1303070,1279422,1279196,1303072,1279417,1279424,1303074]" height="750px">
   <div class="flex flex-col justify-center items-center w-full h-full bg-black/25 text-white gap-4 px-4 box-border">
     <span class="text-4xl font-medium">{{ app:project_name }}</span>
@@ -11,6 +15,9 @@ layout: blank
     </div>
   </div>
 </GalleryCarousel>
+
+<SectionData />
+<hr class="border-base-muted" />
 
 <div class="container mx-auto my-8 px-4 md:px-0 box-border">
 
