@@ -54,7 +54,7 @@ const dataTypes = shallowRef({
   [TYPES.validExtantSpecies]: {
     icon: IconOk,
     label: 'Valid extant species',
-    count: 10645
+    count: 10634
   },
   [TYPES.taxonNames]: {
     icon: IconMicroscope,
@@ -110,7 +110,6 @@ async function loadSpeciesCount() {
     countTaxonNames(VALID_SPECIES_PARAMS),
     countTaxonNames({
       ...VALID_SPECIES_PARAMS,
-      taxon_name_id: [964262],
       taxon_name_classification: ['TaxonNameClassification::Iczn::Fossil']
     })
   ])
