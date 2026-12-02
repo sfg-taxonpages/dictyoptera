@@ -15,6 +15,7 @@ The _{{ app:project_name }}_ file offers a community-curated collection of richl
 | Heidi Hopkins | Founding curator of termite data, with principal contributions from Krishna et al., 2013  |
 | Christian Lucanas | Data Contributor |
 | Dominic Evangelista| Data Contributor |
+| Matt Yoder | Facilitator |
 
 ### Alumni
 
